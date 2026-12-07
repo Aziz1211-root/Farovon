@@ -248,8 +248,8 @@
         </div>
 
         <div class="field">
-          <label for="PhoneNumbe">Номер телефона</label>
-          <input id="PhoneNumbe" name="PhoneNumber" type="number" placeholder="Номер телефона" min="0" autocomplete="phone-number" required>
+          <label for="PhoneNumber">Номер телефона</label>
+          <input id="PhoneNumber" name="PhoneNumber" type="number" placeholder="Номер телефона" min="0" autocomplete="phone-number" required>
           <div class="error" id="lPhoneNumberError">Номер телефона</div>
         </div>
       </section>
@@ -342,7 +342,7 @@
 
       const firstName = document.getElementById('firstName').value.trim();
       const lastName = document.getElementById('lastName').value.trim();
-      const PhoneNumbe = document.getElementById('PhoneNumbe').value.trim();
+      const PhoneNumber = document.getElementById('PhoneNumber').value.trim();
       const vehicleType = document.getElementById('vehicleType').value;
       const capacity = document.getElementById('capacity').value;
       const unit = document.getElementById('unit').value;
@@ -355,7 +355,7 @@
 
       setError('firstName', !firstName);
       setError('lastName', !lastName);
-      setError('PhoneNumbe', !PhoneNumbe);
+      setError('PhoneNumber', !PhoneNumber);
       setError('vehicleType', !vehicleType);
       setError('capacity', !capacity);
       setError('plate', !plateValid);
@@ -365,7 +365,7 @@
       const driverData = {
         firstName,
         lastName,
-        PhoneNumbe,
+        PhoneNumber,
         plate: plateValue,
         vehicleType,
         capacity: Number(capacity),
